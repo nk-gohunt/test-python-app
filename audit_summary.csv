@@ -1,0 +1,4 @@
+date,player_id,total_bets,total_bet_amount,total_win_amount,net_result
+2026-02-25,2101,2,150.0,200.0,50.0
+2026-02-25,2102,1,75.0,150.0,75.0
+2026-02-26,2101,1,300.0,600.0,300.0

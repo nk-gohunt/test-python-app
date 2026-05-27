@@ -1,0 +1,5 @@
+2026-05-26T12:45:56  WARNING  TXN TXN004  –  BET_AMOUNT must be > 0 (got: -20.0)
+2026-05-26T12:45:56  WARNING  TXN TXN005  –  'BET_AMOUNT' is not numeric (got: 'abc')
+2026-05-26T12:45:56  WARNING  TXN TXN006  –  'WIN_AMOUNT' is not numeric (got: 'xyz')
+2026-05-26T12:45:56  WARNING  TXN TXN007  –  TIMESTAMP is not a valid ISO datetime (got: 'not-a-date')
+2026-05-26T12:45:56  WARNING  TXN TXN009  –  BET_AMOUNT must be > 0 (got: 0.0)
